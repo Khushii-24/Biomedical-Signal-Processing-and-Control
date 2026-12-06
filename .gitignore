@@ -1,0 +1,10 @@
+*.pth
+*.pt
+*.npy
+*.zip
+ct_kidney_data/
+out/
+.ipynb_checkpoints/
+__pycache__/
+kaggle.json
+.env

@@ -1,0 +1,8 @@
+PGD50_CE,APGD_DLR,Margin_PGD,worst_case,model,eps_255,bn_drift
+0.82,0.82,0.82,0.82,RES_v2_base_s1,0,False
+0.0,0.002,0.0,0.0,RES_v2_base_s1,1,False
+0.0,0.0,0.0,0.0,RES_v2_base_s1,2,False
+0.0,0.0,0.0,0.0,RES_v2_base_s1,4,False
+0.0,0.0,0.0,0.0,RES_v2_base_s1,8,False
+0.0,0.0,0.0,0.0,RES_v2_base_s1,16,False
+0.0,0.0,0.0,0.0,RES_v2_base_s1,32,False

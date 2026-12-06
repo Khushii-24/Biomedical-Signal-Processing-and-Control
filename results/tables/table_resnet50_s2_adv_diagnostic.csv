@@ -1,0 +1,5 @@
+evaluation,val_512,test_subset_500
+clean,0.881,0.804
+margin_pgd20,0.627,0.44
+margin_pgd50,0.266,0.038
+worst_of_three,0.197,0.02

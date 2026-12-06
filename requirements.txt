@@ -1,0 +1,15 @@
+# versions are not pinned: the Colab environment was not recorded. Pin after `pip freeze` in the session that produced the results.
+torch
+torchvision
+torchattacks
+grad-cam
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+statsmodels
+matplotlib
+seaborn
+Pillow
+tqdm

@@ -1,0 +1,8 @@
+PGD50_CE,APGD_DLR,Margin_PGD,worst_case,model,eps_255,bn_drift
+0.548,0.548,0.548,0.548,VGG_v2_def_plain_lr3e5_s2,0,False
+0.212,0.006,0.054,0.004,VGG_v2_def_plain_lr3e5_s2,1,False
+0.12,0.022,0.016,0.006,VGG_v2_def_plain_lr3e5_s2,2,False
+0.11,0.002,0.0,0.0,VGG_v2_def_plain_lr3e5_s2,4,False
+0.05,0.0,0.0,0.0,VGG_v2_def_plain_lr3e5_s2,8,False
+0.008,0.0,0.0,0.0,VGG_v2_def_plain_lr3e5_s2,16,False
+0.002,0.0,0.0,0.0,VGG_v2_def_plain_lr3e5_s2,32,False

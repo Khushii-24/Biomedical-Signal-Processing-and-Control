@@ -1,0 +1,6 @@
+Feature set,Balanced acc (95% cluster CI),CI excludes chance 0.25
+brightness_mean,0.341 (0.258-0.426),yes
+brightness_hist16,0.646 (0.507-0.776),yes
+silhouette32,0.303 (0.229-0.413),no
+corners,0.293 (0.101-0.465),no
+shape6,0.273 (0.183-0.431),no

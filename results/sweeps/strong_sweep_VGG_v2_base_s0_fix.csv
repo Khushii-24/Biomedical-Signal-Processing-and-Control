@@ -1,0 +1,8 @@
+PGD50_CE,APGD_DLR,Margin_PGD,worst_case,model,eps_255
+0.614,0.614,0.614,0.614,VGG_v2_base_s0_fix,0
+0.0,0.0,0.0,0.0,VGG_v2_base_s0_fix,1
+0.0,0.0,0.0,0.0,VGG_v2_base_s0_fix,2
+0.0,0.0,0.0,0.0,VGG_v2_base_s0_fix,4
+0.0,0.0,0.0,0.0,VGG_v2_base_s0_fix,8
+0.0,0.0,0.0,0.0,VGG_v2_base_s0_fix,16
+0.0,0.0,0.0,0.0,VGG_v2_base_s0_fix,32

@@ -1,0 +1,8 @@
+PGD50_CE,APGD_DLR,Margin_PGD,worst_case,model,eps_255
+0.716,0.716,0.716,0.716,CNN_v2_def_cw_s0,0
+0.538,0.54,0.538,0.536,CNN_v2_def_cw_s0,1
+0.324,0.332,0.34,0.314,CNN_v2_def_cw_s0,2
+0.122,0.174,0.184,0.106,CNN_v2_def_cw_s0,4
+0.08,0.126,0.136,0.066,CNN_v2_def_cw_s0,8
+0.0,0.0,0.0,0.0,CNN_v2_def_cw_s0,16
+0.0,0.0,0.0,0.0,CNN_v2_def_cw_s0,32
